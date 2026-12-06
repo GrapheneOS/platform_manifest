@@ -64,6 +64,7 @@
   <project path="device/google/sdv" name="device/google/sdv" groups="swcar,pdk" clone-depth="1"/>
   <project path="device/google/sdv_display_safety" name="device/google/sdv_display_safety" groups="swcar,pdk" clone-depth="1"/>
   <project path="device/google/shusky-kernels/6.1" name="device_google_shusky-kernels_6.1" remote="grapheneos" clone-depth="1"/>
+  <project path="device/google/spacecraft-kernels/6.18" name="device_google_spacecraft-kernels_6.18" remote="grapheneos" clone-depth="1"/>
   <project path="device/google/stallion-kernels/6.1" name="device_google_stallion-kernels_6.1" remote="grapheneos" clone-depth="1"/>
   <project path="device/google/tangorpro-kernels/6.1" name="device_google_tangorpro-kernels_6.1" remote="grapheneos" clone-depth="1"/>
   <project path="device/google/tegu-kernels/6.1" name="device_google_tegu-kernels_6.1" remote="grapheneos" clone-depth="1"/>

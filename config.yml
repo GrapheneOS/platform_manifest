@@ -41,6 +41,9 @@ additional_projects:
   - path: device/google/shusky-kernels/6.1
     name: device_google_shusky-kernels_6.1
     clone_depth: 1
+  - path: device/google/spacecraft-kernels/6.18
+    name: device_google_spacecraft-kernels_6.18
+    clone_depth: 1
   - path: device/google/stallion-kernels/6.1
     name: device_google_stallion-kernels_6.1
     clone_depth: 1
@@ -249,7 +252,6 @@ removed_aosp_repos:
   - device/google/atv
   - device/google/common/etm
   - device/google/contexthub
-  - device/google/laguna-kernels/6.6
   - device/google/trout
   - kernel/prebuilts/6.18/arm64
   - kernel/prebuilts/6.18/x86-64
