@@ -1,5 +1,6 @@
 aosp_revision: android-17.0.0_r2
 revision: refs/heads/17-qpr2
+security_bulletin_revision: android-17-qpr2.0.0_r1
 additional_remotes:
   - name: grapheneos
     fetch: https://github.com/GrapheneOS/
