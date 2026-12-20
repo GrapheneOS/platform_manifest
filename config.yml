@@ -169,6 +169,7 @@ forked_aosp_repos:
     - platform/external/avb
     - platform/external/cldr
     - platform/external/conscrypt
+    - platform/external/exfatprogs
     - platform/external/icu
     - platform/external/libgav1
     - platform/external/libpng
