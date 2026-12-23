@@ -176,6 +176,7 @@ forked_aosp_repos:
     - platform/external/protobuf
     - platform/external/rust/android-crates-io
     - platform/external/selinux
+    - platform/external/wpa_supplicant_8
     - platform/frameworks/av
     - platform/frameworks/base
     - platform/frameworks/libs/systemui
