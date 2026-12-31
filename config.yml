@@ -80,12 +80,6 @@ additional_projects:
   - path: external/Messaging
     name: platform_external_Messaging
     clone_depth: 1
-  - path: external/NearbyShare
-    name: platform_external_NearbyShare
-    clone_depth: 1
-  - path: external/NearbyShareAWDL
-    name: platform_external_NearbyShareAWDL
-    clone_depth: 1
   - path: external/PdfViewer
     name: platform_external_PdfViewer
     clone_depth: 1
