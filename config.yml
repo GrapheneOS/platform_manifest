@@ -9,50 +9,14 @@ additional_remotes:
 additional_projects:
   - path: branding
     name: branding
-  - path: device/google/akita-kernels/6.1
-    name: device_google_akita-kernels_6.1
-    clone_depth: 1
-  - path: device/google/bluejay-kernels/6.1
-    name: device_google_bluejay-kernels_6.1
-    clone_depth: 1
-  - path: device/google/caimito-kernels/6.1
-    name: device_google_caimito-kernels_6.1
-    clone_depth: 1
-  - path: device/google/comet-kernels/6.1
-    name: device_google_comet-kernels_6.1
-    clone_depth: 1
-  - path: device/google/felix-kernels/6.1
-    name: device_google_felix-kernels_6.1
-    clone_depth: 1
   - path: device/google/laguna-kernels/6.18
     name: device_google_laguna-kernels_6.18
-    clone_depth: 1
-  - path: device/google/lynx-kernels/6.1
-    name: device_google_lynx-kernels_6.1
-    clone_depth: 1
-  - path: device/google/pantah-kernels/6.1
-    name: device_google_pantah-kernels_6.1
     clone_depth: 1
   - path: device/google/pixel-kernels/6.18
     name: device_google_pixel-kernels_6.18
     clone_depth: 1
-  - path: device/google/raviole-kernels/6.1
-    name: device_google_raviole-kernels_6.1
-    clone_depth: 1
-  - path: device/google/shusky-kernels/6.1
-    name: device_google_shusky-kernels_6.1
-    clone_depth: 1
   - path: device/google/spacecraft-kernels/6.18
     name: device_google_spacecraft-kernels_6.18
-    clone_depth: 1
-  - path: device/google/stallion-kernels/6.1
-    name: device_google_stallion-kernels_6.1
-    clone_depth: 1
-  - path: device/google/tangorpro-kernels/6.1
-    name: device_google_tangorpro-kernels_6.1
-    clone_depth: 1
-  - path: device/google/tegu-kernels/6.1
-    name: device_google_tegu-kernels_6.1
     clone_depth: 1
   - path: external/AppCompatConfig
     name: platform_external_AppCompatConfig
@@ -147,10 +111,8 @@ additional_projects:
     name: vendor_state
     clone_depth: 1
 additional_non_manifest_repos:
-  - kernel_common-6.1
   - kernel_common-6.18
   - kernel_manifest-6.18
-  - kernel_pixel_6.1
   - kernel_pixel_6.18_muzel
   - platform_manifest
 forked_aosp_repos:
