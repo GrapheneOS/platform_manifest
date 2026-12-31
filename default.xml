@@ -410,6 +410,8 @@
   <project path="external/nanohttpd" name="platform/external/nanohttpd" groups="pdk"/>
   <project path="external/nanopb-c" name="platform/external/nanopb-c" groups="pdk"/>
   <project path="external/naver-fonts" name="platform/external/naver-fonts" groups="pdk"/>
+  <project path="external/NearbyShare" name="platform_external_NearbyShare" remote="grapheneos" clone-depth="1"/>
+  <project path="external/NearbyShareAWDL" name="platform_external_NearbyShareAWDL" remote="grapheneos" clone-depth="1"/>
   <project path="external/neon_2_sse" name="platform/external/neon_2_sse" groups="pdk"/>
   <project path="external/neven" name="platform/external/neven" groups="pdk"/>
   <project path="external/newfs_msdos" name="platform/external/newfs_msdos" groups="pdk"/>
